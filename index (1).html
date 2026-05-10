@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tushar Jadhav Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#020617;
+color:white;
+overflow-x:hidden;
+}
+
+#progress{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+background:#06b6d4;
+width:0%;
+z-index:999;
+}
+
+.cursor{
+width:20px;
+height:20px;
+border-radius:50%;
+background:#06b6d4;
+position:fixed;
+pointer-events:none;
+filter:blur(6px);
+z-index:1000;
+}
+
+nav{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+z-index:10;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+cursor:pointer;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+color:#38bdf8;
+}
+
+section{
+padding:100px 12%;
+}
+
+.card{
+background:#111827;
+padding:30px;
+border-radius:10px;
+line-height:1.7;
+margin-top:20px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.skill{
+background:#1f2937;
+padding:20px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.skill:hover{
+transform:scale(1.1);
+background:#334155;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.project{
+background:#1f2937;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.project:hover{
+transform:scale(1.05);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="progress"></div>
+<div class="cursor"></div>
+
+<nav>
+<h2>Tushar</h2>
+<ul>
+<li>About</li>
+<li>Skills</li>
+<li>Projects</li>
+<li>Education</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Tushar Jadhav </h1>
+<p>Computer Science Student | Web Developer</p>
+</section>
+
+<section>
+
+<h2>Personal Information</h2>
+
+<div class="card">
+
+<p><b>Name:</b> Tushar Umesh Jadhav</p>
+<p><b>College:</b> MIT Academy of Engineering (MIT AOE)</p>
+<p><b>Course:</b> B.Tech Computer Science</p>
+<p><b>Batch:</b> 2025</p>
+<p><b>Location:</b> India</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>About Me</h2>
+
+<div class="card">
+
+I am a Computer Science student at MIT Academy of Engineering who is passionate about technology, web development and innovation. I enjoy building modern websites, exploring new technologies and creating creative digital solutions.
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Values & Career Objectives</h2>
+
+<div class="card">
+
+<p>• Innovation</p>
+<p>• Creativity</p>
+<p>• Continuous Learning</p>
+<p>• Problem Solving</p>
+
+<p style="margin-top:15px;">
+My goal is to become a skilled software developer and build impactful digital products that solve real world problems.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Skills & Attributes</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">C++</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Creative Thinking</div>
+<div class="skill">Web Development</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Projects / Assignments</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://picsum.photos/400/250">
+<h3>Portfolio Website</h3>
+<p>Modern animated developer portfolio built with HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="project">
+<img src="https://picsum.photos/401/250">
+<h3>Business Idea Platform</h3>
+<p>Concept website designed to help businesses analyze growth strategies.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Education & Training</h2>
+
+<div class="card">
+
+<p><b>Bachelor of Technology</b></p>
+<p>Computer Science Engineering</p>
+<p>MIT Academy of Engineering</p>
+<p>Batch 2025</p>
+
+<br>
+
+<p><b>Training Certificate</b></p>
+<p>Web Development Fundamentals (HTML, CSS, JavaScript)</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Testimonials</h2>
+
+<div class="card">
+
+"Tushar shows strong curiosity for programming and modern web technologies."
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Images / Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/402/250">
+<img src="https://picsum.photos/403/250">
+<img src="https://picsum.photos/404/250">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p>Email : tusharj1932@gmail.com</p>
+<p>Location : India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Tushar Jadhav 
+
+</footer>
+
+<script>
+
+const cursor=document.querySelector(".cursor");
+
+document.addEventListener("mousemove",(e)=>{
+cursor.style.left=e.clientX+"px";
+cursor.style.top=e.clientY+"px";
+});
+
+window.onscroll=()=>{
+let scroll=window.scrollY;
+let height=document.body.scrollHeight-window.innerHeight;
+document.getElementById("progress").style.width=(scroll/height)*100+"%";
+}
+
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(75,window.innerWidth/window.innerHeight,0.1,1000);
+const renderer=new THREE.WebGLRenderer({alpha:true});
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+document.body.appendChild(renderer.domElement);
+
+camera.position.z=5;
+
+const particlesCount=2000;
+const positions=new Float32Array(particlesCount*3);
+
+for(let i=0;i<particlesCount*3;i++){
+positions[i]=(Math.random()-0.5)*20;
+}
+
+const geometry=new THREE.BufferGeometry();
+geometry.setAttribute('position',new THREE.BufferAttribute(positions,3));
+
+const material=new THREE.PointsMaterial({
+size:0.05,
+color:0x06b6d4
+});
+
+const particles=new THREE.Points(geometry,material);
+scene.add(particles);
+
+function animate(){
+requestAnimationFrame(animate);
+particles.rotation.y+=0.0008;
+particles.rotation.x+=0.0004;
+renderer.render(scene,camera);
+}
+
+animate();
+
+</script>
+
+</body>
+</html>
